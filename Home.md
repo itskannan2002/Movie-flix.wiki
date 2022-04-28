@@ -16,14 +16,18 @@ this is the watch list page
 This is the pricing plan
 
 ![](https://github.com/itskannan2002/Movie-flix/blob/master/STATIC/images/Screenshot%20(426).png)
-This is login page 
+This is the login page 
 
 
 ![](https://github.com/itskannan2002/Movie-flix/blob/master/STATIC/images/Screenshot%20(427).png)
-This is signup page 
+This is the signup page 
 
 
 ![](https://github.com/itskannan2002/Movie-flix/blob/master/STATIC/images/Screenshot%20(428).png)
-This the movie details page 
+This is the movie details page 
 
+![](https://github.com/itskannan2002/Movie-flix/blob/master/STATIC/images/Screenshot%20(429).png)
+This is the review page 
 
+![](https://github.com/itskannan2002/Movie-flix/blob/master/STATIC/images/Screenshot%20(430).png)
+This is the payment option 
